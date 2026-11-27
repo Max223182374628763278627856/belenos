@@ -402,7 +402,8 @@ def h1_html(h1):
     for kw in (" à ", " au ", " aux "):
         i = head.rfind(kw)
         if i != -1:
-            return esc(head[:i + len(kw)]) + f'<span class="hl">{esc(head[i + len(kw):])}</span>' + esc(sep + tail)
+            place, comma, rest = head[i + len(kw):].partition(", ")
+            return (esc(head[:i + len(kw)]) + f'<span class="hl">{esc(place)}</span>' + esc(comma + rest + sep + tail))
     return esc(h1)
 
 
