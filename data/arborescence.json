@@ -1,0 +1,1796 @@
+[
+ {
+  "path": "/",
+  "silo": "nantes",
+  "parent": null,
+  "kind": "home",
+  "todo": false,
+  "label": "Accueil (Nantes)",
+  "h1": "Serrurier à Nantes",
+  "query": "serrurier nantes",
+  "neighbors": [],
+  "ctx": [],
+  "niveau": 0
+ },
+ {
+  "path": "/serrurier-quartiers-nantes/",
+  "silo": "quartiers",
+  "parent": "/",
+  "kind": "hub",
+  "todo": false,
+  "label": "Quartiers de Nantes",
+  "h1": "Serrurier dans les quartiers de Nantes",
+  "query": "serrurier quartiers de Nantes",
+  "neighbors": [],
+  "ctx": [],
+  "niveau": 1
+ },
+ {
+  "path": "/serrurier-centre-ville-decre-cathedrale-nantes/",
+  "silo": "quartiers",
+  "parent": "/serrurier-quartiers-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Decré-Cathédrale",
+  "h1": "Serrurier Centre-ville Decré-Cathédrale à Nantes",
+  "query": "serrurier decré-cathédrale nantes",
+  "neighbors": [
+   "/serrurier-centre-ville-bretagne-a-nantes/",
+   "/serrurier-centre-ville-gloriette-feydeau-a-nantes/",
+   "/serrurier-malakoff-saint-donatien-a-nantes/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/serrure-multipoints/",
+   "/changement-de-cremone/",
+   "/serrurier-syndic-copropriete-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-centre-ville-graslin-commerce-nantes/",
+  "silo": "quartiers",
+  "parent": "/serrurier-quartiers-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Graslin-Commerce",
+  "h1": "Serrurier à Graslin-Commerce à Nantes",
+  "query": "serrurier graslin-commerce nantes",
+  "neighbors": [
+   "/serrurier-centre-ville-guisthau-nantes/",
+   "/serrurier-centre-ville-gloriette-feydeau-a-nantes/",
+   "/serrurier-centre-ville-dobree-bon-port-a-nantes/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/serrure-multipoints/",
+   "/changement-de-cremone/",
+   "/serrurier-syndic-copropriete-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-centre-ville-gloriette-feydeau-a-nantes/",
+  "silo": "quartiers",
+  "parent": "/serrurier-quartiers-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Gloriette-Feydeau",
+  "h1": "Serrurier à Centre-ville Gloriette-Feydeau à Nantes",
+  "query": "serrurier gloriette-feydeau nantes",
+  "neighbors": [
+   "/serrurier-centre-ville-graslin-commerce-nantes/",
+   "/serrurier-centre-ville-decre-cathedrale-nantes/",
+   "/serrurier-ile-de-nantes-a-nantes/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/serrure-multipoints/",
+   "/changement-de-cremone/",
+   "/serrurier-syndic-copropriete-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-centre-ville-guisthau-nantes/",
+  "silo": "quartiers",
+  "parent": "/serrurier-quartiers-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Guist'hau",
+  "h1": "Serrurier Centre-ville Guist’hau à Nantes",
+  "query": "serrurier guist'hau nantes",
+  "neighbors": [
+   "/serrurier-centre-ville-graslin-commerce-nantes/",
+   "/serrurier-centre-ville-bretagne-a-nantes/",
+   "/serrurier-centre-ville-dobree-bon-port-a-nantes/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/serrure-multipoints/",
+   "/changement-de-cremone/",
+   "/serrurier-syndic-copropriete-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-centre-ville-bretagne-a-nantes/",
+  "silo": "quartiers",
+  "parent": "/serrurier-quartiers-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Bretagne",
+  "h1": "Serrurier à Centre-ville Bretagne, Nantes",
+  "query": "serrurier bretagne nantes",
+  "neighbors": [
+   "/serrurier-centre-ville-decre-cathedrale-nantes/",
+   "/serrurier-centre-ville-guisthau-nantes/",
+   "/serrurier-saint-felix-a-nantes/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/serrure-multipoints/",
+   "/changement-de-cremone/",
+   "/serrurier-syndic-copropriete-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-centre-ville-madeleine-a-nantes/",
+  "silo": "quartiers",
+  "parent": "/serrurier-quartiers-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Madeleine – Champ de Mars",
+  "h1": "Serrurier à Madeleine – Champ de Mars, Nantes",
+  "query": "serrurier madeleine – champ de mars nantes",
+  "neighbors": [
+   "/serrurier-centre-ville-decre-cathedrale-nantes/",
+   "/serrurier-ile-de-nantes-a-nantes/",
+   "/serrurier-malakoff-saint-donatien-a-nantes/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/serrure-multipoints/",
+   "/changement-de-cremone/",
+   "/serrurier-syndic-copropriete-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-centre-ville-dobree-bon-port-a-nantes/",
+  "silo": "quartiers",
+  "parent": "/serrurier-quartiers-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Dobrée-Bon Port",
+  "h1": "Serrurier à Centre-ville Dobrée-Bon Port",
+  "query": "serrurier dobrée-bon port nantes",
+  "neighbors": [
+   "/serrurier-centre-ville-graslin-commerce-nantes/",
+   "/serrurier-centre-ville-guisthau-nantes/",
+   "/serrurier-chantenay-sainte-anne-a-nantes/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/serrure-multipoints/",
+   "/changement-de-cremone/",
+   "/serrurier-syndic-copropriete-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-ile-de-nantes-a-nantes/",
+  "silo": "quartiers",
+  "parent": "/serrurier-quartiers-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Île de Nantes",
+  "h1": "Serrurier à l’Île de Nantes",
+  "query": "serrurier île de nantes nantes",
+  "neighbors": [
+   "/serrurier-centre-ville-gloriette-feydeau-a-nantes/",
+   "/serrurier-centre-ville-madeleine-a-nantes/",
+   "/serrurier-nantes-sud/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/double-de-cle-nantes/",
+   "/serrure-connectee-nantes/",
+   "/les-differents-types-de-cylindre/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-chantenay-sainte-anne-a-nantes/",
+  "silo": "quartiers",
+  "parent": "/serrurier-quartiers-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Chantenay – Sainte-Anne",
+  "h1": "Serrurier à Chantenay – Sainte-Anne (Nantes)",
+  "query": "serrurier chantenay – sainte-anne nantes",
+  "neighbors": [
+   "/serrurier-centre-ville-dobree-bon-port-a-nantes/",
+   "/serrurier-bellevue-a-nantes/",
+   "/serrurier-zola-a-nantes/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/securiser-son-domicile-nantes/",
+   "/serrure-multipoints/",
+   "/cambriolage-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-bellevue-a-nantes/",
+  "silo": "quartiers",
+  "parent": "/serrurier-quartiers-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Bellevue",
+  "h1": "Serrurier à Bellevue, Nantes",
+  "query": "serrurier bellevue nantes",
+  "neighbors": [
+   "/serrurier-chantenay-sainte-anne-a-nantes/",
+   "/serrurier-dervallieres-a-nantes/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/ouverture-de-porte-claquee-a-nantes/",
+   "/ouverture-changement-cylindre-boite-aux-lettres/",
+   "/serrurier-syndic-copropriete-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-dervallieres-a-nantes/",
+  "silo": "quartiers",
+  "parent": "/serrurier-quartiers-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Dervallières",
+  "h1": "Serrurier aux Dervallières à Nantes",
+  "query": "serrurier dervallières nantes",
+  "neighbors": [
+   "/serrurier-bellevue-a-nantes/",
+   "/serrurier-zola-a-nantes/",
+   "/serrurier-barberie-a-nantes/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/ouverture-de-porte-claquee-a-nantes/",
+   "/ouverture-changement-cylindre-boite-aux-lettres/",
+   "/serrurier-syndic-copropriete-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-barberie-a-nantes/",
+  "silo": "quartiers",
+  "parent": "/serrurier-quartiers-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Breil-Barberie",
+  "h1": "Serrurier à Breil-Barberie, Nantes",
+  "query": "serrurier breil-barberie nantes",
+  "neighbors": [
+   "/serrurier-dervallieres-a-nantes/",
+   "/serrurier-zola-a-nantes/",
+   "/serrurier-nantes-nord-a-nantes/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/securiser-son-domicile-nantes/",
+   "/serrure-multipoints/",
+   "/cambriolage-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-nantes-nord-a-nantes/",
+  "silo": "quartiers",
+  "parent": "/serrurier-quartiers-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Nantes Nord",
+  "h1": "Serrurier à Nantes Nord",
+  "query": "serrurier nantes nord nantes",
+  "neighbors": [
+   "/serrurier-barberie-a-nantes/",
+   "/serrurier-nantes-erdre/",
+   "/serrurier-saint-felix-a-nantes/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/ouverture-de-porte-claquee-a-nantes/",
+   "/ouverture-changement-cylindre-boite-aux-lettres/",
+   "/serrurier-syndic-copropriete-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-nantes-erdre/",
+  "silo": "quartiers",
+  "parent": "/serrurier-quartiers-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Nantes Erdre",
+  "h1": "Serrurier à Nantes Erdre",
+  "query": "serrurier nantes erdre nantes",
+  "neighbors": [
+   "/serrurier-nantes-nord-a-nantes/",
+   "/serrurier-doulon-nantes/",
+   "/serrurier-saint-felix-a-nantes/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/double-de-cle-nantes/",
+   "/serrure-connectee-nantes/",
+   "/les-differents-types-de-cylindre/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-saint-felix-a-nantes/",
+  "silo": "quartiers",
+  "parent": "/serrurier-quartiers-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Hauts-Pavés – Saint-Félix",
+  "h1": "Serrurier à Hauts-Pavés – Saint-Félix, Nantes",
+  "query": "serrurier hauts-pavés – saint-félix nantes",
+  "neighbors": [
+   "/serrurier-centre-ville-bretagne-a-nantes/",
+   "/serrurier-nantes-nord-a-nantes/",
+   "/serrurier-nantes-erdre/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/securiser-son-domicile-nantes/",
+   "/serrure-multipoints/",
+   "/cambriolage-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-malakoff-saint-donatien-a-nantes/",
+  "silo": "quartiers",
+  "parent": "/serrurier-quartiers-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Malakoff – Saint-Donatien",
+  "h1": "Serrurier à Malakoff – Saint-Donatien à Nantes",
+  "query": "serrurier malakoff – saint-donatien nantes",
+  "neighbors": [
+   "/serrurier-centre-ville-madeleine-a-nantes/",
+   "/serrurier-centre-ville-decre-cathedrale-nantes/",
+   "/serrurier-doulon-nantes/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/ouverture-de-porte-claquee-a-nantes/",
+   "/ouverture-changement-cylindre-boite-aux-lettres/",
+   "/serrurier-syndic-copropriete-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-zola-a-nantes/",
+  "silo": "quartiers",
+  "parent": "/serrurier-quartiers-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Zola",
+  "h1": "Serrurier Quartier Zola à Nantes",
+  "query": "serrurier zola nantes",
+  "neighbors": [
+   "/serrurier-chantenay-sainte-anne-a-nantes/",
+   "/serrurier-dervallieres-a-nantes/",
+   "/serrurier-barberie-a-nantes/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/securiser-son-domicile-nantes/",
+   "/serrure-multipoints/",
+   "/cambriolage-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-doulon-nantes/",
+  "silo": "quartiers",
+  "parent": "/serrurier-quartiers-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Doulon",
+  "h1": "Serrurier à Doulon (Nantes)",
+  "query": "serrurier doulon nantes",
+  "neighbors": [
+   "/serrurier-bottiere-a-nantes/",
+   "/serrurier-malakoff-saint-donatien-a-nantes/",
+   "/serrurier-nantes-erdre/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/securiser-son-domicile-nantes/",
+   "/serrure-multipoints/",
+   "/cambriolage-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-bottiere-a-nantes/",
+  "silo": "quartiers",
+  "parent": "/serrurier-quartiers-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Bottière",
+  "h1": "Serrurier à Bottière à Nantes",
+  "query": "serrurier bottière nantes",
+  "neighbors": [
+   "/serrurier-doulon-nantes/",
+   "/serrurier-nantes-erdre/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/ouverture-de-porte-claquee-a-nantes/",
+   "/ouverture-changement-cylindre-boite-aux-lettres/",
+   "/serrurier-syndic-copropriete-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-nantes-sud/",
+  "silo": "quartiers",
+  "parent": "/serrurier-quartiers-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Nantes Sud",
+  "h1": "Serrurier à Nantes Sud",
+  "query": "serrurier nantes sud nantes",
+  "neighbors": [
+   "/serrurier-ile-de-nantes-a-nantes/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/securiser-son-domicile-nantes/",
+   "/serrure-multipoints/",
+   "/cambriolage-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-urgence-nantes/",
+  "silo": "urgences",
+  "parent": "/",
+  "kind": "hub",
+  "todo": false,
+  "label": "Urgences",
+  "h1": "Serrurier d’urgence à Nantes",
+  "query": "serrurier urgence nantes",
+  "neighbors": [],
+  "ctx": [
+   "/ouverture-de-porte-nantes/",
+   "/arnaque-serrurier/",
+   "/depannage-serrurier-quelle-prise-en-charge-assurance-habitation/"
+  ],
+  "niveau": 1
+ },
+ {
+  "path": "/cambriolage-nantes/",
+  "silo": "urgences",
+  "parent": "/serrurier-urgence-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Après un cambriolage",
+  "h1": "Protéger sa maison du cambriolage à Nantes : Quelle serrure choisir ?",
+  "query": "serrurier après cambriolage nantes",
+  "neighbors": [],
+  "ctx": [
+   "/securiser-son-domicile-nantes/",
+   "/depannage-serrurier-quelle-prise-en-charge-assurance-habitation/",
+   "/changement-de-serrure-a-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-nuit-nantes/",
+  "silo": "urgences",
+  "parent": "/serrurier-urgence-nantes/",
+  "kind": "page",
+  "todo": true,
+  "label": "Le soir et la nuit",
+  "h1": "Serrurier le soir et la nuit à Nantes",
+  "query": "serrurier nuit nantes",
+  "neighbors": [],
+  "ctx": [
+   "/ouverture-de-porte-claquee-a-nantes/",
+   "/arnaque-serrurier/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-dimanche-nantes/",
+  "silo": "urgences",
+  "parent": "/serrurier-urgence-nantes/",
+  "kind": "page",
+  "todo": true,
+  "label": "Dimanche et jours fériés",
+  "h1": "Serrurier le dimanche et les jours fériés à Nantes",
+  "query": "serrurier dimanche nantes",
+  "neighbors": [],
+  "ctx": [
+   "/ouverture-de-porte-claquee-a-nantes/",
+   "/arnaque-serrurier/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-communes-nantes/",
+  "silo": "communes",
+  "parent": "/",
+  "kind": "hub",
+  "todo": false,
+  "label": "Communes",
+  "h1": "Serrurier dans les communes autour de Nantes",
+  "query": "serrurier agglomération nantaise / autour de Nantes",
+  "neighbors": [],
+  "ctx": [],
+  "niveau": 1
+ },
+ {
+  "path": "/serrurier-basse-goulaine/",
+  "silo": "communes",
+  "parent": "/serrurier-communes-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Basse-Goulaine",
+  "h1": "Serrurier à Basse-Goulaine",
+  "query": "serrurier basse-goulaine",
+  "neighbors": [
+   "/serrurier-saint-sebastien-sur-loire/",
+   "/serrurier-vertou/",
+   "/serrurier-sainte-luce-sur-loire/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/securiser-son-domicile-nantes/",
+   "/changement-de-cremone/",
+   "/cambriolage-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-sautron/",
+  "silo": "communes",
+  "parent": "/serrurier-communes-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Sautron",
+  "h1": "Serrurier à Sautron",
+  "query": "serrurier sautron",
+  "neighbors": [
+   "/serrurier-orvault/",
+   "/serrurier-saint-herblain/",
+   "/serrurier-coueron/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/securiser-son-domicile-nantes/",
+   "/changement-de-cremone/",
+   "/cambriolage-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-orvault/",
+  "silo": "communes",
+  "parent": "/serrurier-communes-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Orvault",
+  "h1": "Serrurier à Orvault",
+  "query": "serrurier orvault",
+  "neighbors": [
+   "/serrurier-sautron/",
+   "/serrurier-saint-herblain/",
+   "/serrurier-la-chapelle-sur-erdre/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/securiser-son-domicile-nantes/",
+   "/changement-de-cremone/",
+   "/cambriolage-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-indre/",
+  "silo": "communes",
+  "parent": "/serrurier-communes-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Indre",
+  "h1": "Serrurier à Indre",
+  "query": "serrurier indre",
+  "neighbors": [
+   "/serrurier-coueron/",
+   "/serrurier-saint-herblain/",
+   "/serrurier-la-montagne/",
+   "/serrurier-bouguenais/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/securiser-son-domicile-nantes/",
+   "/changement-de-cremone/",
+   "/cambriolage-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-thouare-sur-loire/",
+  "silo": "communes",
+  "parent": "/serrurier-communes-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Thouaré-sur-Loire",
+  "h1": "Serrurier à Thouaré-sur-Loire",
+  "query": "serrurier thouaré-sur-loire",
+  "neighbors": [
+   "/serrurier-sainte-luce-sur-loire/",
+   "/serrurier-carquefou/",
+   "/serrurier-mauves-sur-loire/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/securiser-son-domicile-nantes/",
+   "/changement-de-cremone/",
+   "/cambriolage-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-saint-aignan-de-grandlieu/",
+  "silo": "communes",
+  "parent": "/serrurier-communes-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Saint-Aignan-de-Grandlieu",
+  "h1": "Serrurier à Saint-Aignan-de-Grandlieu",
+  "query": "serrurier saint-aignan-de-grandlieu",
+  "neighbors": [
+   "/serrurier-bouguenais/",
+   "/serrurier-bouaye/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/securiser-son-domicile-nantes/",
+   "/changement-de-cremone/",
+   "/cambriolage-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-la-montagne/",
+  "silo": "communes",
+  "parent": "/serrurier-communes-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "La Montagne",
+  "h1": "Serrurier à La Montagne",
+  "query": "serrurier la montagne",
+  "neighbors": [
+   "/serrurier-saint-jean-de-boiseau/",
+   "/serrurier-bouguenais/",
+   "/serrurier-indre/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/securiser-son-domicile-nantes/",
+   "/changement-de-cremone/",
+   "/cambriolage-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-vertou/",
+  "silo": "communes",
+  "parent": "/serrurier-communes-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Vertou",
+  "h1": "Serrurier à Vertou",
+  "query": "serrurier vertou",
+  "neighbors": [
+   "/serrurier-reze/",
+   "/serrurier-les-sorinieres/",
+   "/serrurier-saint-sebastien-sur-loire/",
+   "/serrurier-basse-goulaine/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/securiser-son-domicile-nantes/",
+   "/changement-de-cremone/",
+   "/cambriolage-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-mauves-sur-loire/",
+  "silo": "communes",
+  "parent": "/serrurier-communes-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Mauves-sur-Loire",
+  "h1": "Serrurier à Mauves-sur-Loire",
+  "query": "serrurier mauves-sur-loire",
+  "neighbors": [
+   "/serrurier-thouare-sur-loire/",
+   "/serrurier-carquefou/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/securiser-son-domicile-nantes/",
+   "/changement-de-cremone/",
+   "/cambriolage-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-saint-jean-de-boiseau/",
+  "silo": "communes",
+  "parent": "/serrurier-communes-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Saint-Jean-de-Boiseau",
+  "h1": "Serrurier à Saint-Jean-de-Boiseau",
+  "query": "serrurier saint-jean-de-boiseau",
+  "neighbors": [
+   "/serrurier-la-montagne/",
+   "/serrurier-le-pellerin/",
+   "/serrurier-brains/",
+   "/serrurier-bouguenais/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/securiser-son-domicile-nantes/",
+   "/changement-de-cremone/",
+   "/cambriolage-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-le-pellerin/",
+  "silo": "communes",
+  "parent": "/serrurier-communes-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Le Pellerin",
+  "h1": "Serrurier au Pellerin",
+  "query": "serrurier le pellerin",
+  "neighbors": [
+   "/serrurier-saint-jean-de-boiseau/",
+   "/serrurier-brains/",
+   "/serrurier-saint-leger-les-vignes/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/securiser-son-domicile-nantes/",
+   "/changement-de-cremone/",
+   "/cambriolage-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-brains/",
+  "silo": "communes",
+  "parent": "/serrurier-communes-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Brains",
+  "h1": "Serrurier à Brains",
+  "query": "serrurier brains",
+  "neighbors": [
+   "/serrurier-bouaye/",
+   "/serrurier-saint-leger-les-vignes/",
+   "/serrurier-saint-jean-de-boiseau/",
+   "/serrurier-le-pellerin/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/securiser-son-domicile-nantes/",
+   "/changement-de-cremone/",
+   "/cambriolage-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-bouaye/",
+  "silo": "communes",
+  "parent": "/serrurier-communes-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Bouaye",
+  "h1": "Serrurier à Bouaye",
+  "query": "serrurier bouaye",
+  "neighbors": [
+   "/serrurier-brains/",
+   "/serrurier-saint-aignan-de-grandlieu/",
+   "/serrurier-saint-leger-les-vignes/",
+   "/serrurier-bouguenais/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/securiser-son-domicile-nantes/",
+   "/changement-de-cremone/",
+   "/cambriolage-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-carquefou/",
+  "silo": "communes",
+  "parent": "/serrurier-communes-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Carquefou",
+  "h1": "Serrurier à Carquefou",
+  "query": "serrurier carquefou",
+  "neighbors": [
+   "/serrurier-la-chapelle-sur-erdre/",
+   "/serrurier-thouare-sur-loire/",
+   "/serrurier-sainte-luce-sur-loire/",
+   "/serrurier-mauves-sur-loire/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/securiser-son-domicile-nantes/",
+   "/changement-de-cremone/",
+   "/cambriolage-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-sainte-luce-sur-loire/",
+  "silo": "communes",
+  "parent": "/serrurier-communes-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Sainte-Luce-sur-Loire",
+  "h1": "Serrurier à Sainte-Luce-sur-Loire",
+  "query": "serrurier sainte-luce-sur-loire",
+  "neighbors": [
+   "/serrurier-thouare-sur-loire/",
+   "/serrurier-carquefou/",
+   "/serrurier-basse-goulaine/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/securiser-son-domicile-nantes/",
+   "/changement-de-cremone/",
+   "/cambriolage-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-reze/",
+  "silo": "communes",
+  "parent": "/serrurier-communes-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Rezé",
+  "h1": "Serrurier à Rezé",
+  "query": "serrurier rezé",
+  "neighbors": [
+   "/serrurier-bouguenais/",
+   "/serrurier-vertou/",
+   "/serrurier-les-sorinieres/",
+   "/serrurier-saint-sebastien-sur-loire/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/securiser-son-domicile-nantes/",
+   "/changement-de-cremone/",
+   "/cambriolage-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-les-sorinieres/",
+  "silo": "communes",
+  "parent": "/serrurier-communes-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Les Sorinières",
+  "h1": "Serrurier aux Sorinières",
+  "query": "serrurier les sorinières",
+  "neighbors": [
+   "/serrurier-reze/",
+   "/serrurier-vertou/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/securiser-son-domicile-nantes/",
+   "/changement-de-cremone/",
+   "/cambriolage-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-bouguenais/",
+  "silo": "communes",
+  "parent": "/serrurier-communes-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Bouguenais",
+  "h1": "Serrurier à Bouguenais",
+  "query": "serrurier bouguenais",
+  "neighbors": [
+   "/serrurier-reze/",
+   "/serrurier-saint-aignan-de-grandlieu/",
+   "/serrurier-la-montagne/",
+   "/serrurier-bouaye/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/securiser-son-domicile-nantes/",
+   "/changement-de-cremone/",
+   "/cambriolage-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-saint-sebastien-sur-loire/",
+  "silo": "communes",
+  "parent": "/serrurier-communes-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Saint-Sébastien-sur-Loire",
+  "h1": "Serrurier à Saint-Sébastien-sur-Loire",
+  "query": "serrurier saint-sébastien-sur-loire",
+  "neighbors": [
+   "/serrurier-reze/",
+   "/serrurier-vertou/",
+   "/serrurier-basse-goulaine/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/securiser-son-domicile-nantes/",
+   "/changement-de-cremone/",
+   "/cambriolage-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-la-chapelle-sur-erdre/",
+  "silo": "communes",
+  "parent": "/serrurier-communes-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "La Chapelle-sur-Erdre",
+  "h1": "Serrurier à La Chapelle-sur-Erdre",
+  "query": "serrurier la chapelle-sur-erdre",
+  "neighbors": [
+   "/serrurier-carquefou/",
+   "/serrurier-orvault/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/securiser-son-domicile-nantes/",
+   "/changement-de-cremone/",
+   "/cambriolage-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-coueron/",
+  "silo": "communes",
+  "parent": "/serrurier-communes-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Couëron",
+  "h1": "Serrurier à Couëron",
+  "query": "serrurier couëron",
+  "neighbors": [
+   "/serrurier-saint-herblain/",
+   "/serrurier-indre/",
+   "/serrurier-sautron/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/securiser-son-domicile-nantes/",
+   "/changement-de-cremone/",
+   "/cambriolage-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-saint-leger-les-vignes/",
+  "silo": "communes",
+  "parent": "/serrurier-communes-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Saint-Léger-les-Vignes",
+  "h1": "Serrurier à Saint-Léger-les-Vignes",
+  "query": "serrurier saint-léger-les-vignes",
+  "neighbors": [
+   "/serrurier-brains/",
+   "/serrurier-bouaye/",
+   "/serrurier-le-pellerin/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/securiser-son-domicile-nantes/",
+   "/changement-de-cremone/",
+   "/cambriolage-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-saint-herblain/",
+  "silo": "communes",
+  "parent": "/serrurier-communes-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Saint-Herblain",
+  "h1": "Serrurier à Saint-Herblain",
+  "query": "serrurier saint-herblain",
+  "neighbors": [
+   "/serrurier-orvault/",
+   "/serrurier-coueron/",
+   "/serrurier-indre/",
+   "/serrurier-sautron/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/securiser-son-domicile-nantes/",
+   "/changement-de-cremone/",
+   "/cambriolage-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrurier-beautour-a-vertou/",
+  "silo": "communes",
+  "parent": "/serrurier-vertou/",
+  "kind": "page",
+  "todo": true,
+  "label": "Beautour (Vertou)",
+  "h1": "Serrurier à Beautour, Vertou",
+  "query": "serrurier beautour vertou",
+  "neighbors": [],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/securiser-son-domicile-nantes/",
+   "/changement-de-cremone/",
+   "/cambriolage-nantes/"
+  ],
+  "niveau": 3
+ },
+ {
+  "path": "/prestations/",
+  "silo": "services",
+  "parent": "/",
+  "kind": "hub",
+  "todo": false,
+  "label": "Services",
+  "h1": "Prestations de Bélénos Serrurerie",
+  "query": "prestations serrurerie nantes",
+  "neighbors": [],
+  "ctx": [],
+  "niveau": 1
+ },
+ {
+  "path": "/ouverture-de-porte-nantes/",
+  "silo": "services",
+  "parent": "/prestations/",
+  "kind": "family",
+  "todo": false,
+  "label": "Ouverture",
+  "h1": "Ouverture de porte à Nantes : claquée, bloquée ou fermée à clé",
+  "query": "ouverture de porte à nantes",
+  "neighbors": [
+   "/changement-de-serrure-a-nantes/",
+   "/perte-de-cles/",
+   "/securiser-son-domicile-nantes/",
+   "/serrurier-professionnels-nantes/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/arnaque-serrurier/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/ouverture-de-porte-claquee-a-nantes/",
+  "silo": "services",
+  "parent": "/ouverture-de-porte-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Porte claquée à Nantes",
+  "h1": "Porte claquée à Nantes : ouvrir sans casse et sans se faire avoir",
+  "query": "ouverture de porte claquée à nantes",
+  "neighbors": [
+   "/ouvrir-une-porte-claquee/",
+   "/ouverture-fine-nantes/",
+   "/ouverture-par-destruction-de-la-serrure-et-ou-cylindre/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/arnaque-serrurier/"
+  ],
+  "niveau": 3
+ },
+ {
+  "path": "/ouvrir-une-porte-claquee/",
+  "silo": "services",
+  "parent": "/ouverture-de-porte-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "La technique de la radio",
+  "h1": "La technique de la radio : ce qu’elle ouvre, ce qu’elle n’ouvre pas",
+  "query": "ouvrir une porte claquée avec une radio",
+  "neighbors": [
+   "/ouverture-de-porte-claquee-a-nantes/",
+   "/ouverture-fine-nantes/",
+   "/ouverture-par-destruction-de-la-serrure-et-ou-cylindre/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/arnaque-serrurier/"
+  ],
+  "niveau": 3
+ },
+ {
+  "path": "/ouverture-fine-nantes/",
+  "silo": "services",
+  "parent": "/ouverture-de-porte-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Ouverture fine à Nantes",
+  "h1": "Ouverture fine à Nantes : ouvrir sans casser la serrure",
+  "query": "ouverture fine à nantes : ouvrir sans casser",
+  "neighbors": [
+   "/ouverture-de-porte-claquee-a-nantes/",
+   "/ouvrir-une-porte-claquee/",
+   "/ouverture-par-destruction-de-la-serrure-et-ou-cylindre/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/presse/serrurier-certifie-madelin-sa/"
+  ],
+  "niveau": 3
+ },
+ {
+  "path": "/ouverture-par-destruction-de-la-serrure-et-ou-cylindre/",
+  "silo": "services",
+  "parent": "/ouverture-de-porte-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Ouverture par destruction",
+  "h1": "Ouverture par destruction : quand détruire le cylindre est le moindre mal",
+  "query": "ouverture par destruction du cylindre à nantes",
+  "neighbors": [
+   "/ouverture-de-porte-claquee-a-nantes/",
+   "/ouvrir-une-porte-claquee/",
+   "/ouverture-fine-nantes/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/arnaque-serrurier/"
+  ],
+  "niveau": 3
+ },
+ {
+  "path": "/coffre-fort-bloque-serrurier/",
+  "silo": "services",
+  "parent": "/ouverture-de-porte-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Coffre-fort bloqué",
+  "h1": "Coffre-fort bloqué : ouvrir sans abîmer ce qu’il y a dedans",
+  "query": "ouverture de coffre-fort à nantes",
+  "neighbors": [
+   "/ouverture-de-porte-claquee-a-nantes/",
+   "/ouvrir-une-porte-claquee/",
+   "/ouverture-fine-nantes/"
+  ],
+  "ctx": [
+   "/presse/serrurier-certifie-madelin-sa/"
+  ],
+  "niveau": 3
+ },
+ {
+  "path": "/changement-de-serrure-a-nantes/",
+  "silo": "services",
+  "parent": "/prestations/",
+  "kind": "family",
+  "todo": false,
+  "label": "Serrures",
+  "h1": "Changement de serrure à Nantes : le budget vient d’un diagnostic",
+  "query": "changement de serrure à nantes",
+  "neighbors": [
+   "/ouverture-de-porte-nantes/",
+   "/perte-de-cles/",
+   "/securiser-son-domicile-nantes/",
+   "/serrurier-professionnels-nantes/"
+  ],
+  "ctx": [
+   "/cambriolage-nantes/",
+   "/presse/partenaires-belenos-serrurerie/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/changement-de-cylindre/",
+  "silo": "services",
+  "parent": "/changement-de-serrure-a-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Changement de cylindre",
+  "h1": "Changement de cylindre : rendre les anciennes clés inutiles",
+  "query": "changement de cylindre à nantes",
+  "neighbors": [
+   "/les-differents-types-de-cylindre/",
+   "/serrure-multipoints/",
+   "/reparation-serrures-toutes-marques-fichet-kaba-bricard-vachette-serrurier-expert/"
+  ],
+  "ctx": [
+   "/cambriolage-nantes/"
+  ],
+  "niveau": 3
+ },
+ {
+  "path": "/les-differents-types-de-cylindre/",
+  "silo": "services",
+  "parent": "/changement-de-serrure-a-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Les différents types de cylindre de serrure",
+  "h1": "Les différents types de cylindre de serrure",
+  "query": "types de cylindre de serrure : lequel choisir",
+  "neighbors": [
+   "/changement-de-cylindre/",
+   "/serrure-multipoints/",
+   "/reparation-serrures-toutes-marques-fichet-kaba-bricard-vachette-serrurier-expert/"
+  ],
+  "ctx": [],
+  "niveau": 3
+ },
+ {
+  "path": "/serrure-multipoints/",
+  "silo": "services",
+  "parent": "/changement-de-serrure-a-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Serrure multipoints",
+  "h1": "Serrure multipoints : 3, 5 ou 7 points, comment choisir",
+  "query": "serrure multipoints à nantes : 3, 5 ou 7 points",
+  "neighbors": [
+   "/changement-de-cylindre/",
+   "/les-differents-types-de-cylindre/",
+   "/reparation-serrures-toutes-marques-fichet-kaba-bricard-vachette-serrurier-expert/"
+  ],
+  "ctx": [
+   "/cambriolage-nantes/",
+   "/presse/partenaires-belenos-serrurerie/"
+  ],
+  "niveau": 3
+ },
+ {
+  "path": "/reparation-serrures-toutes-marques-fichet-kaba-bricard-vachette-serrurier-expert/",
+  "silo": "services",
+  "parent": "/changement-de-serrure-a-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Réparation de serrure",
+  "h1": "Réparation de serrure : ce qui se répare, ce qui se remplace",
+  "query": "réparation de serrure à nantes, toutes marques",
+  "neighbors": [
+   "/changement-de-cylindre/",
+   "/les-differents-types-de-cylindre/",
+   "/serrure-multipoints/"
+  ],
+  "ctx": [
+   "/presse/partenaires-belenos-serrurerie/"
+  ],
+  "niveau": 3
+ },
+ {
+  "path": "/serrure-fichet-remplacement-cylindre/",
+  "silo": "services",
+  "parent": "/changement-de-serrure-a-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Serrure Fichet à Nantes",
+  "h1": "Serrure Fichet à Nantes : dépannage et remplacement du cylindre",
+  "query": "serrure fichet à nantes : dépannage, cylindre d'origine ou adaptable",
+  "neighbors": [
+   "/changement-de-cylindre/",
+   "/les-differents-types-de-cylindre/",
+   "/serrure-multipoints/"
+  ],
+  "ctx": [
+   "/presse/partenaires-belenos-serrurerie/"
+  ],
+  "niveau": 3
+ },
+ {
+  "path": "/changement-de-cremone/",
+  "silo": "services",
+  "parent": "/changement-de-serrure-a-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Changement de crémone",
+  "h1": "Changement de crémone : mesurer avant d’acheter",
+  "query": "changement de crémone à nantes",
+  "neighbors": [
+   "/changement-de-cylindre/",
+   "/les-differents-types-de-cylindre/",
+   "/serrure-multipoints/"
+  ],
+  "ctx": [],
+  "niveau": 3
+ },
+ {
+  "path": "/ouverture-changement-cylindre-boite-aux-lettres/",
+  "silo": "services",
+  "parent": "/changement-de-serrure-a-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Cylindre de boîte aux lettres",
+  "h1": "Cylindre de boîte aux lettres : le remplacer sans forcer",
+  "query": "cylindre de boîte aux lettres à nantes",
+  "neighbors": [
+   "/changement-de-cylindre/",
+   "/les-differents-types-de-cylindre/",
+   "/serrure-multipoints/"
+  ],
+  "ctx": [],
+  "niveau": 3
+ },
+ {
+  "path": "/changer-ses-serrures-demenagement/",
+  "silo": "services",
+  "parent": "/changement-de-serrure-a-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Changer ses serrures lors de son déménagement à Nantes",
+  "h1": "Changer ses serrures lors de son déménagement à Nantes",
+  "query": "changer ses serrures après un déménagement à nantes",
+  "neighbors": [
+   "/changement-de-cylindre/",
+   "/les-differents-types-de-cylindre/",
+   "/serrure-multipoints/"
+  ],
+  "ctx": [
+   "/serrurier-communes-nantes/"
+  ],
+  "niveau": 3
+ },
+ {
+  "path": "/perte-de-cles/",
+  "silo": "services",
+  "parent": "/prestations/",
+  "kind": "family",
+  "todo": false,
+  "label": "Clés",
+  "h1": "Perte de clés : qui détient un double ?",
+  "query": "perte de clés à nantes : que faire ?",
+  "neighbors": [
+   "/ouverture-de-porte-nantes/",
+   "/changement-de-serrure-a-nantes/",
+   "/securiser-son-domicile-nantes/",
+   "/serrurier-professionnels-nantes/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/depannage-serrurier-quelle-prise-en-charge-assurance-habitation/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/double-de-cle-nantes/",
+  "silo": "services",
+  "parent": "/perte-de-cles/",
+  "kind": "page",
+  "todo": false,
+  "label": "Double de clé protégée à Nantes",
+  "h1": "Double de clé protégée à Nantes",
+  "query": "double de clé protégée à nantes, sur carte de propriété",
+  "neighbors": [
+   "/cle-cassee-nantes/"
+  ],
+  "ctx": [
+   "/presse/partenaires-belenos-serrurerie/"
+  ],
+  "niveau": 3
+ },
+ {
+  "path": "/cle-cassee-nantes/",
+  "silo": "services",
+  "parent": "/perte-de-cles/",
+  "kind": "page",
+  "todo": false,
+  "label": "Clé cassée à Nantes",
+  "h1": "Clé cassée à Nantes : Comment faire ?",
+  "query": "clé cassée dans la serrure à nantes",
+  "neighbors": [
+   "/double-de-cle-nantes/"
+  ],
+  "ctx": [
+   "/serrurier-urgence-nantes/"
+  ],
+  "niveau": 3
+ },
+ {
+  "path": "/securiser-son-domicile-nantes/",
+  "silo": "services",
+  "parent": "/prestations/",
+  "kind": "family",
+  "todo": false,
+  "label": "Sécurisation",
+  "h1": "Comment sécuriser son domicile avec un serrurier à Nantes ?",
+  "query": "sécuriser son domicile à nantes, comment faire ?",
+  "neighbors": [
+   "/ouverture-de-porte-nantes/",
+   "/changement-de-serrure-a-nantes/",
+   "/perte-de-cles/",
+   "/serrurier-professionnels-nantes/"
+  ],
+  "ctx": [
+   "/cambriolage-nantes/",
+   "/depannage-serrurier-quelle-prise-en-charge-assurance-habitation/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/serrure-connectee-nantes/",
+  "silo": "services",
+  "parent": "/securiser-son-domicile-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Serrure connectée à Nantes",
+  "h1": "Serrure connectée à Nantes : le cylindre commande tout",
+  "query": "serrure connectée à nantes : pose et configuration",
+  "neighbors": [],
+  "ctx": [
+   "/cambriolage-nantes/"
+  ],
+  "niveau": 3
+ },
+ {
+  "path": "/serrurier-professionnels-nantes/",
+  "silo": "services",
+  "parent": "/prestations/",
+  "kind": "family",
+  "todo": false,
+  "label": "Professionnels",
+  "h1": "Serrurier pour les professionnels à Nantes : réquisition, syndics, commerces, locaux",
+  "query": "serrurier pour les professionnels à nantes",
+  "neighbors": [
+   "/ouverture-de-porte-nantes/",
+   "/changement-de-serrure-a-nantes/",
+   "/perte-de-cles/",
+   "/securiser-son-domicile-nantes/"
+  ],
+  "ctx": [
+   "/presse/serrurier-certifie-madelin-sa/",
+   "/serrurier-communes-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/ouverture-sur-requisition/",
+  "silo": "services",
+  "parent": "/serrurier-professionnels-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "Ouverture sur réquisition à Nantes",
+  "h1": "Ouverture sur réquisition à Nantes : commissaires de justice, bailleurs, police",
+  "query": "ouverture sur réquisition à nantes",
+  "neighbors": [
+   "/serrurier-syndic-copropriete-nantes/"
+  ],
+  "ctx": [
+   "/presse/serrurier-certifie-madelin-sa/"
+  ],
+  "niveau": 3
+ },
+ {
+  "path": "/serrurier-syndic-copropriete-nantes/",
+  "silo": "services",
+  "parent": "/serrurier-professionnels-nantes/",
+  "kind": "page",
+  "todo": false,
+  "label": "pour syndics et copropriétés à Nantes",
+  "h1": "Serrurier pour syndics et copropriétés à Nantes : parties communes",
+  "query": "serrurier syndic et copropriété à nantes",
+  "neighbors": [
+   "/ouverture-sur-requisition/"
+  ],
+  "ctx": [
+   "/serrurier-quartiers-nantes/"
+  ],
+  "niveau": 3
+ },
+ {
+  "path": "/tarif-serrurier-nantes/",
+  "silo": "services",
+  "parent": "/prestations/",
+  "kind": "page",
+  "todo": false,
+  "label": "Tarifs",
+  "h1": "Tarif serrurerie Bélénos",
+  "query": "tarif serrurier nantes",
+  "neighbors": [],
+  "ctx": [
+   "/arnaque-serrurier/",
+   "/depannage-serrurier-quelle-prise-en-charge-assurance-habitation/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/a-propos/",
+  "silo": "apropos",
+  "parent": "/",
+  "kind": "hub",
+  "todo": true,
+  "label": "À propos",
+  "h1": "À propos de Bélénos, serrurier à Nantes depuis 2007",
+  "query": "bélénos serrurier",
+  "neighbors": [],
+  "ctx": [
+   "/prestations/",
+   "/serrurier-urgence-nantes/"
+  ],
+  "niveau": 1
+ },
+ {
+  "path": "/avis/",
+  "silo": "apropos",
+  "parent": "/a-propos/",
+  "kind": "page",
+  "todo": true,
+  "label": "Avis clients",
+  "h1": "Avis clients de Bélénos",
+  "query": "avis serrurier bélénos",
+  "neighbors": [],
+  "ctx": [
+   "/prestations/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/garanties/",
+  "silo": "apropos",
+  "parent": "/a-propos/",
+  "kind": "page",
+  "todo": true,
+  "label": "Garanties",
+  "h1": "Nos garanties d'intervention",
+  "query": "garantie serrurier nantes",
+  "neighbors": [],
+  "ctx": [
+   "/tarif-serrurier-nantes/",
+   "/prestations/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/presse/serrurier-certifie-madelin-sa/",
+  "silo": "apropos",
+  "parent": "/a-propos/",
+  "kind": "page",
+  "todo": false,
+  "label": "Formation Madelin",
+  "h1": "Serrurier Nantes formé chez Madelin SA : les trois niveaux de diplômes",
+  "query": null,
+  "neighbors": [],
+  "ctx": [
+   "/coffre-fort-bloque-serrurier/",
+   "/ouverture-fine-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/arnaque-serrurier/",
+  "silo": "apropos",
+  "parent": "/a-propos/",
+  "kind": "page",
+  "todo": false,
+  "label": "Arnaques",
+  "h1": "Arnaque serrurier, comment mieux vous protéger ?",
+  "query": null,
+  "neighbors": [],
+  "ctx": [
+   "/serrurier-urgence-nantes/",
+   "/tarif-serrurier-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/depannage-serrurier-quelle-prise-en-charge-assurance-habitation/",
+  "silo": "apropos",
+  "parent": "/a-propos/",
+  "kind": "page",
+  "todo": false,
+  "label": "Assurance habitation",
+  "h1": "Serrurier et assurance habitation : qui paie, et dans quels cas ?",
+  "query": null,
+  "neighbors": [],
+  "ctx": [
+   "/cambriolage-nantes/",
+   "/ouverture-de-porte-nantes/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/presse/",
+  "silo": "apropos",
+  "parent": "/a-propos/",
+  "kind": "page",
+  "todo": false,
+  "label": "Presse",
+  "h1": "Presse et Communication",
+  "query": null,
+  "neighbors": [],
+  "ctx": [
+   "/prestations/"
+  ],
+  "niveau": 2
+ },
+ {
+  "path": "/presse/partenaires-belenos-serrurerie/",
+  "silo": "apropos",
+  "parent": "/presse/",
+  "kind": "page",
+  "todo": false,
+  "label": "Partenaires",
+  "h1": "Les partenaires de Bélénos",
+  "query": null,
+  "neighbors": [],
+  "ctx": [
+   "/serrure-fichet-remplacement-cylindre/",
+   "/serrure-multipoints/"
+  ],
+  "niveau": 3
+ },
+ {
+  "path": "/category/actualites/",
+  "silo": "apropos",
+  "parent": "/presse/",
+  "kind": "page",
+  "todo": false,
+  "label": "Actualités",
+  "h1": "Actualités",
+  "query": null,
+  "neighbors": [],
+  "ctx": [
+   "/prestations/"
+  ],
+  "niveau": 3
+ },
+ {
+  "path": "/produits/",
+  "silo": "produits",
+  "parent": "/",
+  "kind": "hub",
+  "todo": true,
+  "label": "Produits",
+  "h1": "Produits",
+  "query": null,
+  "neighbors": [],
+  "ctx": [],
+  "niveau": 1
+ },
+ {
+  "path": "/contact/",
+  "silo": "hors",
+  "parent": null,
+  "kind": "util",
+  "todo": false,
+  "label": "Contact",
+  "h1": "Prendre contact",
+  "query": null,
+  "neighbors": [],
+  "ctx": [],
+  "niveau": null
+ },
+ {
+  "path": "/assistant/",
+  "silo": "hors",
+  "parent": null,
+  "kind": "util",
+  "todo": false,
+  "label": "Une question avant d'appeler ?",
+  "h1": "Une question avant d’appeler ?",
+  "query": null,
+  "neighbors": [],
+  "ctx": [],
+  "niveau": null
+ },
+ {
+  "path": "/mentions-legales/",
+  "silo": "hors",
+  "parent": null,
+  "kind": "util",
+  "todo": false,
+  "label": "Mentions légales",
+  "h1": "Mentions légales",
+  "query": null,
+  "neighbors": [
+   "/conditions-generales-utilisation/",
+   "/declaration-de-confidentialite-ue/"
+  ],
+  "ctx": [],
+  "niveau": null
+ },
+ {
+  "path": "/conditions-generales-de-vente-et-dintervention/",
+  "silo": "hors",
+  "parent": null,
+  "kind": "util",
+  "todo": false,
+  "label": "CGV et d'intervention",
+  "h1": "Conditions générales de vente et d’intervention",
+  "query": null,
+  "neighbors": [],
+  "ctx": [],
+  "niveau": null
+ },
+ {
+  "path": "/politique-de-confidentialite/",
+  "silo": "hors",
+  "parent": null,
+  "kind": "util",
+  "todo": false,
+  "label": "Politique de confidentialité",
+  "h1": "Politique de confidentialité",
+  "query": null,
+  "neighbors": [],
+  "ctx": [],
+  "niveau": null
+ },
+ {
+  "path": "/politique-de-cookies-ue/",
+  "silo": "hors",
+  "parent": null,
+  "kind": "util",
+  "todo": false,
+  "label": "Politique de cookies",
+  "h1": "Politique de cookies (UE)",
+  "query": null,
+  "neighbors": [],
+  "ctx": [],
+  "niveau": null
+ },
+ {
+  "path": "/conditions-generales-utilisation/",
+  "silo": "hors",
+  "parent": null,
+  "kind": "util",
+  "todo": false,
+  "label": "CGU",
+  "h1": "Conditions Générales d’Utilisation et Politique de Confidentialité du site web de Bélénos",
+  "query": null,
+  "neighbors": [],
+  "ctx": [],
+  "niveau": null
+ },
+ {
+  "path": "/declaration-de-confidentialite-ue/",
+  "silo": "hors",
+  "parent": null,
+  "kind": "util",
+  "todo": false,
+  "label": "Déclaration de confidentialité (UE)",
+  "h1": "Déclaration de confidentialité (UE)",
+  "query": null,
+  "neighbors": [],
+  "ctx": [],
+  "niveau": null
+ }
+]
