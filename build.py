@@ -120,13 +120,15 @@ add("/cambriolage-nantes/", "urgences", "/serrurier-urgence-nantes/", query="ser
     label="Après un cambriolage",
     note="Page fille « après cambriolage ». H1 actuel orienté prévention, title orienté urgence : à aligner sur l'urgence.",
     ctx=["/securiser-son-domicile-nantes/", "/depannage-serrurier-quelle-prise-en-charge-assurance-habitation/", "/changement-de-serrure-a-nantes/"])
-add("/serrurier-nuit-nantes/", "urgences", "/serrurier-urgence-nantes/", todo=True, label="Le soir et la nuit",
-    h1="Serrurier le soir et la nuit à Nantes", query="serrurier nuit nantes",
-    note="À créer seulement si les interventions de nuit sont réellement pratiquées. URL proposée.",
+add("/serrurier-soir-nantes/", "urgences", "/serrurier-urgence-nantes/", todo=True, label="Le soir, jusqu'à 21 h",
+    h1="Serrurier le soir à Nantes, jusqu'à 21 h", query="serrurier soir nantes",
+    note="Le site affiche « pas d'intervention de nuit » : la page ne doit viser que le soir (jusqu'à 21 h), "
+         "jamais « serrurier nuit ». URL proposée.",
     ctx=["/ouverture-de-porte-claquee-a-nantes/", "/arnaque-serrurier/"])
-add("/serrurier-dimanche-nantes/", "urgences", "/serrurier-urgence-nantes/", todo=True, label="Dimanche et jours fériés",
-    h1="Serrurier le dimanche et les jours fériés à Nantes", query="serrurier dimanche nantes",
-    note="À créer seulement si les interventions du dimanche sont réellement pratiquées. URL proposée.",
+add("/serrurier-dimanche-nantes/", "urgences", "/serrurier-urgence-nantes/", todo=True, label="Le dimanche, de 18 h à 21 h",
+    h1="Serrurier le dimanche à Nantes, de 18 h à 21 h", query="serrurier dimanche nantes",
+    note="Horaires affichés sur le site : dimanche 18 h à 21 h, samedi fermé. Ne pas promettre les jours fériés "
+         "sans confirmation. URL proposée.",
     ctx=["/ouverture-de-porte-claquee-a-nantes/", "/arnaque-serrurier/"])
 
 # ---------------------------------------------------------------- communes
@@ -316,6 +318,65 @@ def body_links(p):
 
 
 # ---------------------------------------------------------------- rendu
+PHONE = "02 40 43 24 14"
+
+PHOTOS = {
+    "/": "hero-cylindre", "/ouverture-de-porte-nantes/": "porte-blindee",
+    "/ouverture-de-porte-claquee-a-nantes/": "porte-claquee", "/ouvrir-une-porte-claquee/": "porte-claquee",
+    "/ouverture-fine-nantes/": "atelier", "/ouverture-par-destruction-de-la-serrure-et-ou-cylindre/": "destruction",
+    "/ouverture-changement-cylindre-boite-aux-lettres/": "boite-aux-lettres", "/changement-de-cremone/": "cremone",
+    "/changement-de-serrure-a-nantes/": "serrure-bloquee", "/reparation-serrures-toutes-marques-fichet-kaba-bricard-vachette-serrurier-expert/": "reze",
+    "/changement-de-cylindre/": "saint-herblain", "/les-differents-types-de-cylindre/": "hero-cylindre",
+    "/serrure-multipoints/": "decre", "/serrure-fichet-remplacement-cylindre/": "guisthau",
+    "/cambriolage-nantes/": "carquefou", "/securiser-son-domicile-nantes/": "guisthau",
+    "/serrurier-urgence-nantes/": "nantes-sud", "/prestations/": "serrure-bloquee",
+    "/serrurier-quartiers-nantes/": "decre", "/serrurier-communes-nantes/": "la-chapelle",
+    "/perte-de-cles/": "saint-herblain", "/double-de-cle-nantes/": "hero-cylindre", "/cle-cassee-nantes/": "chantenay",
+    "/serrurier-professionnels-nantes/": "boite-aux-lettres", "/serrurier-syndic-copropriete-nantes/": "boite-aux-lettres",
+    "/ouverture-sur-requisition/": "destruction", "/tarif-serrurier-nantes/": "porte-claquee",
+    "/serrurier-chantenay-sainte-anne-a-nantes/": "chantenay", "/serrurier-centre-ville-decre-cathedrale-nantes/": "decre",
+    "/serrurier-centre-ville-guisthau-nantes/": "guisthau", "/serrurier-nantes-erdre/": "nantes-erdre",
+    "/serrurier-nantes-sud/": "nantes-sud", "/serrurier-saint-herblain/": "saint-herblain",
+    "/serrurier-carquefou/": "carquefou", "/serrurier-la-chapelle-sur-erdre/": "la-chapelle", "/serrurier-reze/": "reze",
+}
+CAPTIONS = {
+    "chantenay": "Chantenay, septembre 2026 : ouverture et remplacement après cambriolage",
+    "saint-herblain": "Saint-Herblain, mai 2025 : cylindre A2P remplacé",
+    "carquefou": "Carquefou, août 2021 : serrure forcée remplacée après cambriolage",
+    "la-chapelle": "La Chapelle-sur-Erdre, octobre 2024 : serrure de garage remplacée",
+    "nantes-erdre": "Nantes Erdre, septembre 2026 : crémone et cylindre remplacés",
+    "guisthau": "Guist'hau, août 2023 : porte resécurisée après tentative de cambriolage",
+    "decre": "Decré-Cathédrale, janvier 2026 : nouvel ensemble de porte blindée",
+    "nantes-sud": "Nantes Sud, septembre 2021 : porte d'appartement rouverte après cambriolage",
+    "reze": "Rezé, mai 2021 : cylindres changés sur une serrure Kaba",
+}
+PLACE_PHOTOS = {"chantenay": "/serrurier-chantenay-sainte-anne-a-nantes/", "saint-herblain": "/serrurier-saint-herblain/",
+                "carquefou": "/serrurier-carquefou/", "la-chapelle": "/serrurier-la-chapelle-sur-erdre/",
+                "nantes-erdre": "/serrurier-nantes-erdre/", "guisthau": "/serrurier-centre-ville-guisthau-nantes/",
+                "decre": "/serrurier-centre-ville-decre-cathedrale-nantes/", "nantes-sud": "/serrurier-nantes-sud/",
+                "reze": "/serrurier-reze/"}
+FALLBACK = {"quartiers": ["decre", "guisthau", "chantenay", "nantes-erdre", "nantes-sud"],
+            "communes": ["la-chapelle", "carquefou", "saint-herblain", "reze"],
+            "urgences": ["porte-claquee", "nantes-sud"], "services": ["serrure-bloquee", "porte-blindee"],
+            "apropos": ["atelier"], "produits": ["hero-cylindre"], "hors": ["atelier"], "nantes": ["hero-cylindre"]}
+PRICES = {"/ouverture-de-porte-nantes/": 96, "/ouverture-de-porte-claquee-a-nantes/": 96,
+          "/ouverture-par-destruction-de-la-serrure-et-ou-cylindre/": 125,
+          "/ouverture-changement-cylindre-boite-aux-lettres/": 96, "/changement-de-cremone/": 180,
+          "/changement-de-cylindre/": 160}
+SECTION_TITLES = {"Quartiers voisins": "Les quartiers voisins", "Communes voisines": "Les communes voisines",
+                  "Pages sœurs": "Dans la même rubrique", "Autres familles": "Mes autres interventions",
+                  "Pages filles": "Le détail de mes interventions", "Les 23 communes": "Mes communes d'intervention",
+                  "Les 20 quartiers": "Mes quartiers d'intervention", "Têtes de silo": "Où et quand j'interviens",
+                  "Services principaux": "Mes interventions", "Page parente": "Pour aller plus loin"}
+
+
+def photo(p):
+    if p in PHOTOS:
+        return PHOTOS[p]
+    fb = FALLBACK[nodes[p]["silo"]]
+    return fb[sum(map(ord, p)) % len(fb)]
+
+
 def esc(s):
     return html.escape(str(s or ""), quote=True)
 
@@ -326,9 +387,7 @@ def file_for(p):
 
 def rel(frm, to):
     depth = len([x for x in frm.split("/") if x])
-    pre = "../" * depth
-    tgt = to.lstrip("/")
-    return (pre + tgt) or "./"
+    return ("../" * depth + to.lstrip("/")) or "./"
 
 
 def link(frm, to, cls=""):
@@ -337,45 +396,77 @@ def link(frm, to, cls=""):
     return f'<a class="{c}" href="{rel(frm, to)}">{esc(n["label"])}</a>'
 
 
+def h1_html(h1):
+    """Met en orange le lieu de la première partie du H1, comme sur le site (« Serrurier à <b>Nantes</b> »)."""
+    head, sep, tail = h1.partition(" : ")
+    for kw in (" à ", " au ", " aux "):
+        i = head.rfind(kw)
+        if i != -1:
+            return esc(head[:i + len(kw)]) + f'<span class="hl">{esc(head[i + len(kw):])}</span>' + esc(sep + tail)
+    return esc(h1)
+
+
+def card(frm, to, big=True):
+    n = nodes[to]
+    img = rel(frm, f"/assets/img/{photo(to)}.jpg")
+    price = PRICES.get(to)
+    pr = f'<p class="price">À partir de <b>{price} € TTC</b></p>' if price else ""
+    sub = esc(crawl[to]["meta"][:150] + ("…" if len(crawl[to]["meta"]) > 150 else "")) if to in crawl and crawl[to].get("meta") else \
+        ("Page proposée, à créer seulement si elle correspond à une intervention réelle." if n["todo"] else "")
+    cls = "card" + (" todo" if n["todo"] else "")
+    return (f'<a class="{cls}" href="{rel(frm, to)}"><span class="ph-img" style="background-image:url({img})"></span>'
+            f'<span class="cb"><span class="ct">{esc(n["label"])}</span><span class="cs">{sub}</span>{pr}'
+            f'<span class="more">En savoir plus →</span></span></a>')
+
+
+def chips(frm, xs):
+    return '<ul class="chips">' + "".join(f"<li>{link(frm, x)}</li>" for x in xs) + "</ul>"
+
+
 CSS = open(os.path.join(ROOT, "src", "style.css"), encoding="utf-8").read()
 JS = open(os.path.join(ROOT, "src", "app.js"), encoding="utf-8").read()
 
+FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
+         '<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">')
 
-def shell(frm, title, body, active=None):
-    css_href = rel(frm, "/assets/style.css")
-    js_href = rel(frm, "/assets/app.js")
-    menu = "".join(
-        f'<li>{link(frm, p, "on" if active == p else "")}</li>' for p, _ in MENU)
+
+def shell(frm, title, body, active=None, seo_panel=""):
+    menu = "".join(f'<li>{link(frm, p, "on" if active == p else "")}</li>' for p, _ in MENU)
+    fixed = " · ".join(link(frm, x) for x, _ in FOOT_FIXED[:4])
+    legal = " · ".join(link(frm, x) for x, _ in FOOT_FIXED[4:])
     return f"""<!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{esc(title)}</title><meta name="robots" content="noindex,nofollow">
-<link rel="stylesheet" href="{css_href}"></head>
+<title>{esc(title)}</title><meta name="robots" content="noindex,nofollow">{FONTS}
+<link rel="stylesheet" href="{rel(frm, '/assets/style.css')}"></head>
 <body>
-<div class="mock-bar"><span>Maquette belenos.services · architecture en silos</span>
-<span><a href="{rel(frm, '/arborescence/')}">Arborescence</a>
-<label><input type="checkbox" id="ann-toggle" checked> Annotations SEO</label></span></div>
-<header class="site-head"><a class="logo" href="{rel(frm, '/')}">Bélénos<small>Serrurier à Nantes</small></a>
-<nav aria-label="Menu principal" class="menu"><ul>{menu}</ul></nav>
-<span class="cta">Appeler</span></header>
+<header class="hd" data-zone="Menu du haut : liens entre silos, vers les pages hub"><div class="wrap hd-in">
+<a class="logo" href="{rel(frm, '/')}">BÉLÉNOS<small>Serrurier à Nantes depuis 2007</small></a>
+<nav aria-label="Menu principal"><ul class="menu">{menu}</ul></nav>
+<a class="btn btn-or btn-sm" href="tel:+33240432414">☎ Téléphone</a></div></header>
 {body}
-<script src="{js_href}"></script></body></html>"""
+<footer class="ft" data-zone="Pied de page fixe : identique sur toutes les pages"><div class="wrap">
+<div class="ft-cols">
+<div><h4>Serrurier Nantes Bélénos</h4><p>1 rue du Benelux<br>44300 Nantes<br><b>{PHONE}</b></p>
+<p class="small">Lundi au vendredi 7 h à 21 h<br>Dimanche 18 h à 21 h<br>Samedi fermé, pas d'intervention de nuit</p></div>
+<div><h4>Bélénos</h4><p class="ft-links">{fixed}</p></div>
+</div>
+<p class="ft-legal">Serrurier à Nantes depuis 2007 · Formé chez Madelin SA, niveaux 1 à 3 · Serrures certifiées A2P · Assurance RC professionnelle et décennale<br>{legal}</p>
+</div></footer>
+<div class="mock" role="group" aria-label="Outils de la maquette"><span>Maquette</span>
+<a href="{rel(frm, '/arborescence/')}">Arborescence</a>
+<label><input type="checkbox" id="seo-toggle"> Vue SEO</label></div>
+{seo_panel}
+<script src="{rel(frm, '/assets/app.js')}"></script></body></html>"""
 
 
-def render_page(p):
+CHECKS = ["J'arrive en moins de 30 minutes, à Nantes et dans l'agglomération",
+          "Prix annoncé = prix payé : dépannage à partir de 96 € TTC, devis gratuit par téléphone ou sur photos",
+          "Du lundi au vendredi de 7 h à 21 h, le dimanche de 18 h à 21 h"]
+
+
+def seo_panel(p):
     n = nodes[p]
     s = SILOS[n["silo"]]
-    crumbs = " <span>›</span> ".join(
-        (link(p, c) if c != p else f"<strong>{esc(nodes[c]['label'])}</strong>") for c in chain(p)) if n["parent"] else ""
-    groups = body_links(p)
-    gl = "".join(
-        f'<div class="lg"><h3>{esc(g)}</h3><ul>' + "".join(f"<li>{link(p, x)}</li>" for x in xs) + "</ul></div>"
-        for g, xs in groups)
-    ctx = "".join(f"<li>{link(p, x)}</li>" for x in n["ctx"] if x in nodes)
-    ctx_html = (f'<div class="foot-ctx"><div class="wrap"><h4>Pied de page contextuel <em>(liens vers d\'autres silos, '
-                f'liés au sujet)</em></h4><ul>{ctx}</ul></div></div>') if ctx else ""
-    fixed = "".join(f"<li>{link(p, x)}</li>" for x, _ in FOOT_FIXED)
-    menu_active = next((m for m, _ in MENU if m in chain(p)), None)
-    # annotations
     rows = [("Silo", f'<b style="color:{s["color"]}">{esc(s["label"])}</b>'),
             ("Rôle", {"home": "Accueil, sommet de tous les silos", "hub": "Page hub (tête de silo)",
                       "family": "Tête de famille", "page": "Page fille", "util": "Hors silo"}[n["kind"]]),
@@ -390,34 +481,73 @@ def render_page(p):
         rows.append(("Statut", "<b>À créer seulement si réalité (intervention réelle et demande visible)</b>"))
     if n["note"]:
         rows.append(("Note", esc(n["note"])))
-    ann = "".join(f"<tr><th>{a}</th><td>{b}</td></tr>" for a, b in rows)
-    todo_banner = '<p class="todo-banner">Page à créer (pointillés) : rien n\'existe encore à cette URL.</p>' if n["todo"] else ""
-    body = f"""
-<div class="wrap layout">
-<main style="--silo:{s['color']}">
-{f'<nav class="crumbs" aria-label="Fil d’Ariane">{crumbs}</nav>' if crumbs else ''}
-<span class="badge">{esc(s['label'])}</span>
-{todo_banner}
-<h1>{esc(n['h1'])}</h1>
-<div class="ph"><i></i><i></i><i class="s"></i></div>
-<div class="cta-box">Bloc d'appel : téléphone, délai d'intervention, devis</div>
-<div class="ph"><i></i><i></i><i></i><i class="s"></i></div>
-<section class="links"><h2>Maillage du corps de page <em>(même silo)</em></h2>{gl or '<p class="muted">Aucun lien de silo (page hors silo).</p>'}</section>
-<div class="ph"><i></i><i class="s"></i></div>
-</main>
-<aside class="ann"><h2>Annotations</h2><table>{ann}</table></aside>
-</div>
-{ctx_html}
-<footer class="foot-fixed"><div class="wrap"><h4>Pied de page fixe <em>(identique partout)</em></h4><ul>{fixed}</ul>
-<p class="muted">Bélénos · Serrurier à Nantes depuis 2007</p></div></footer>"""
-    return shell(p, n["title"] or n["h1"], body, menu_active)
+    t = "".join(f"<tr><th>{a}</th><td>{b}</td></tr>" for a, b in rows)
+    return f'<aside class="seo-panel" aria-label="Annotations SEO"><h2>Annotations SEO</h2><table>{t}</table></aside>'
+
+
+def render_page(p):
+    n = nodes[p]
+    crumbs = ""
+    if n["parent"]:
+        crumbs = " › ".join((link(p, c) if c != p else f"<span>{esc(nodes[c]['label'])}</span>") for c in chain(p))
+        crumbs = f'<nav class="crumbs" aria-label="Fil d’Ariane" data-zone="Fil d’Ariane">{crumbs}</nav>'
+    sub = crawl.get(p, {}).get("meta") or ("Page proposée dans la nouvelle architecture." if n["todo"] else "")
+    img = rel(p, f"/assets/img/{photo(p)}.jpg")
+    todo = (f'<p class="todo-banner">Page proposée : elle n’existe pas encore. À créer seulement si elle correspond '
+            f'à une intervention réelle et à une demande visible.</p>') if n["todo"] else ""
+    checks = "".join(f"<li>{esc(c)}</li>" for c in CHECKS)
+    hero = f"""<section class="hero"><div class="wrap hero-in"><div class="hero-txt">
+{crumbs}<span class="open"><i></i>Ouvert : intervention en moins de 30 minutes</span>
+<h1>{h1_html(n['h1'])}</h1><p class="lead">{esc(sub)}</p>{todo}
+<ul class="checks">{checks}</ul>
+<p class="hero-btns"><a class="btn btn-or" href="tel:+33240432414">☎ Appeler le {PHONE}</a>
+<a class="btn btn-ghost" href="{rel(p, '/contact/')}">Envoyer des photos</a></p></div>
+<div class="hero-img" style="background-image:url({img})"><span class="g-badge"><b>✔ Noté 5/5 sur Google</b>
+<span class="stars">★★★★★</span> Plus de 230 avis clients</span></div></div></section>
+<div class="trust"><div class="wrap trust-in"><span><b class="g">G</b> <span class="stars">★★★★★</span> Sur plus de 230 avis 5/5</span>
+<span>Par téléphone <b>{PHONE}</b></span><span>Par photos <b>Devis gratuit</b></span></div></div>"""
+
+    # corps de page : même silo
+    sections = []
+    for g, xs in body_links(p):
+        title = SECTION_TITLES.get(g, g)
+        if g.startswith("Tarifs"):
+            sections.append(f'<p class="tarif-link">Le prix de chaque intervention est affiché : {link(p, xs[0])} →</p>')
+            continue
+        many = len(xs) > 8 or n["silo"] in ("quartiers", "communes") and g != "Page parente"
+        if g == "Page parente":
+            sections.append(f'<p class="parent-link">← Retour : {link(p, xs[0])}</p>')
+        elif many:
+            sections.append(f'<div class="zone-box"><h3>📍 {esc(title)}</h3>{chips(p, xs)}</div>')
+        else:
+            sections.append(f'<h3 class="sec-h">{esc(title)}</h3><div class="cards">' + "".join(card(p, x) for x in xs) + "</div>")
+    ph = photo(p)
+    recent = ""
+    if ph in CAPTIONS and PLACE_PHOTOS.get(ph) == p:
+        recent = (f'<figure class="recent"><img src="{img}" alt=""><figcaption>Intervention récente : {esc(CAPTIONS[ph])}</figcaption></figure>')
+    body_sec = (f'<section class="silo-body" data-zone="Corps de page : uniquement des liens du même silo"><div class="wrap">'
+                f'{recent}{"".join(sections) or "<p>Page hors silo : elle n’est liée que depuis le pied de page fixe.</p>"}</div></section>')
+
+    steps = """<section class="steps"><div class="wrap narrow"><h2>Comment se passe un dépannage avec moi</h2><ol>
+<li><b>L'appel.</b> Vous m'expliquez ce qui arrive à votre porte ; une photo suffit souvent.</li>
+<li><b>Le tarif.</b> Je vous annonce le tarif avant de partir ; le devis est gratuit.</li>
+<li><b>Le déplacement.</b> J'arrive généralement en moins de 30 minutes.</li>
+<li><b>L'intervention.</b> Ouverture fine en première intention, sans casse quand c'est possible.</li>
+<li><b>La facture.</b> Détaillée, avec les pièces posées, utile pour votre assurance.</li></ol></div></section>"""
+
+    ctx = [x for x in n["ctx"] if x in nodes]
+    ctx_html = (f'<section class="ctx" data-zone="Pied de page contextuel : liens vers d’autres silos, liés au sujet">'
+                f'<div class="wrap"><h2>À lire aussi</h2><div class="cards cards-sm">'
+                + "".join(card(p, x) for x in ctx) + "</div></div></section>") if ctx else ""
+    menu_active = next((m for m, _ in MENU if m in chain(p)), None)
+    return shell(p, n["title"] or n["h1"], hero + body_sec + steps + ctx_html, menu_active, seo_panel(p))
 
 
 def tree_html(p, frm="/arborescence/"):
     n = nodes[p]
     cls = f"node k-{n['kind']}" + (" todo" if n["todo"] else "")
     kids = "".join(f"<li>{tree_html(c, frm)}</li>" for c in n["children"])
-    meta = "" if n["todo"] else f'<span class="m">{n["inlinks"]} liens</span>'
+    meta = "" if n["todo"] else f'<span class="m">{n["inlinks"]} liens aujourd’hui</span>'
     inner = f'<a class="{cls} silo-{n["silo"]}" href="{rel(frm, p)}">{esc(n["label"])}{meta}</a>'
     if kids:
         return f'<details open><summary>{inner}<span class="cnt">{len(n["children"])}</span></summary><ul>{kids}</ul></details>'
@@ -433,34 +563,33 @@ def render_tree():
     hors = "".join(f"<li>{link(frm, p)}</li>" for p in order if nodes[p]["silo"] == "hors")
     counts = {}
     for p in order:
-        n = nodes[p]
-        if not n["todo"]:
-            counts[n["silo"]] = counts.get(n["silo"], 0) + 1
+        if not nodes[p]["todo"]:
+            counts[nodes[p]["silo"]] = counts.get(nodes[p]["silo"], 0) + 1
     todo_n = sum(1 for p in order if nodes[p]["todo"])
     stat = "".join(f'<li><b style="color:{SILOS[k]["color"]}">{v}</b> {esc(SILOS[k]["label"])}</li>' for k, v in counts.items())
     old = ["/conseils-serrurier/", "/contact-belenos/", "/serrurier-centre-ville-champ-de-mars-a-nantes/", "/serrurier-beautour-a-vertou/"]
     oldl = "".join(f"<tr><td><code>{u}</code></td></tr>" for u in old)
-    body = f"""
+    body = f"""<section class="hero hero-tree"><div class="wrap"><span class="open"><i></i>Nouvelle architecture du site</span>
+<h1>L’arborescence de <span class="hl">belenos.services</span></h1>
+<p class="lead">{len(crawl)} pages existantes et {todo_n} pages proposées, rangées en silos. Les adresses des pages ne changent pas : seuls les liens entre elles bougent.
+Cliquez sur une case pour voir la page telle qu’elle serait organisée.</p>
+<ul class="legend"><li><span class="lg-hub"></span>Page hub (tête de silo)</li><li><span class="lg-fam"></span>Tête de famille</li>
+<li><span class="lg-page"></span>Page fille</li><li><span class="lg-todo"></span>À créer seulement si réalité</li></ul></div></section>
 <div class="wrap tree-page">
-<h1>Arborescence en silos</h1>
-<p class="lead">87 pages existantes (crawl du 26/11/2026), {todo_n} pages proposées en pointillés. Les URL ne changent pas : seuls les liens bougent.
-Chaque case mène à la page de la maquette.</p>
-<ul class="legend"><li><span class="lg-hub"></span>Page hub (tête de silo)</li><li><span class="lg-fam"></span>Tête de famille (Services)</li>
-<li><span class="lg-page"></span>Page fille</li><li><span class="lg-todo"></span>À créer seulement si réalité</li></ul>
 <div class="root-node"><a class="node k-home silo-nantes" href="{rel(frm, '/')}">Accueil = Nantes<span class="m">« serrurier nantes »</span></a></div>
 <div class="cols">{''.join(cols)}</div>
 <div class="grid2">
-<section class="card"><h2>Pages par silo</h2><ul class="stats">{stat}</ul></section>
-<section class="card"><h2>Hors silo : pied de page fixe</h2><ul class="flat">{hors}</ul></section>
-<section class="card"><h2>Navigation entre silos</h2><ul class="flat">
+<section class="box"><h2>Pages par silo</h2><ul class="stats">{stat}</ul></section>
+<section class="box"><h2>Hors silo : pied de page fixe</h2><ul class="chips">{hors}</ul></section>
+<section class="box"><h2>Navigation entre silos</h2><ul class="plain">
 <li><b>Menu du haut :</b> Urgences, Communes, Services, À propos</li>
 <li><b>Pied de page fixe :</b> À propos, Tarifs, Contact, mentions légales</li>
-<li><b>Pied de page contextuel :</b> propre à chaque page, vers les autres silos selon le sujet</li>
-<li><b>Fil d'Ariane :</b> Accueil › Hub › Page</li></ul></section>
-<section class="card"><h2>Anciennes URL encore indexées</h2><table class="t"><tr><th>URL (absentes du crawl, à traiter)</th></tr>{oldl}
+<li><b>Pied de page contextuel (« À lire aussi ») :</b> propre à chaque page, vers les autres silos selon le sujet</li>
+<li><b>Fil d’Ariane :</b> Accueil › Hub › Page</li></ul></section>
+<section class="box"><h2>Anciennes URL encore indexées</h2><table class="t"><tr><th>URL (absentes du crawl, à traiter)</th></tr>{oldl}
 <tr><td>+ anciens quartiers de Rezé, Orvault, Bouguenais, Carquefou</td></tr></table></section>
 </div>
-<section class="card"><h2>Ordre de mise en œuvre</h2><ol>
+<section class="box"><h2>Ordre de mise en œuvre</h2><ol>
 <li>Pied de page à deux étages (fixe + contextuel)</li><li>Menu du haut : pages hub</li>
 <li>Repositionner les hubs Quartiers de Nantes et Communes sur leurs requêtes</li><li>Maillage du corps de page, silo par silo</li>
 <li>Silo Urgences : pages filles</li><li>Silo À propos, puis Produits</li></ol>
@@ -481,6 +610,7 @@ if os.path.isdir(OUT):  # vide docs/ sans supprimer le dossier (il peut être se
 write(os.path.join(OUT, "assets", "style.css"), CSS)
 write(os.path.join(OUT, "assets", "app.js"), JS)
 write(os.path.join(OUT, ".nojekyll"), "")
+shutil.copytree(os.path.join(ROOT, "src", "img"), os.path.join(OUT, "assets", "img"))
 for p in order:
     write(file_for(p), render_page(p))
 write(file_for("/arborescence/"), render_tree())

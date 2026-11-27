@@ -496,14 +496,14 @@
   "niveau": 2
  },
  {
-  "path": "/serrurier-nuit-nantes/",
+  "path": "/serrurier-soir-nantes/",
   "silo": "urgences",
   "parent": "/serrurier-urgence-nantes/",
   "kind": "page",
   "todo": true,
-  "label": "Le soir et la nuit",
-  "h1": "Serrurier le soir et la nuit à Nantes",
-  "query": "serrurier nuit nantes",
+  "label": "Le soir, jusqu'à 21 h",
+  "h1": "Serrurier le soir à Nantes, jusqu'à 21 h",
+  "query": "serrurier soir nantes",
   "neighbors": [],
   "ctx": [
    "/ouverture-de-porte-claquee-a-nantes/",
@@ -517,8 +517,8 @@
   "parent": "/serrurier-urgence-nantes/",
   "kind": "page",
   "todo": true,
-  "label": "Dimanche et jours fériés",
-  "h1": "Serrurier le dimanche et les jours fériés à Nantes",
+  "label": "Le dimanche, de 18 h à 21 h",
+  "h1": "Serrurier le dimanche à Nantes, de 18 h à 21 h",
   "query": "serrurier dimanche nantes",
   "neighbors": [],
   "ctx": [
